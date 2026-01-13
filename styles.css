@@ -1,0 +1,117 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    margin: 0;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+    width: 100px;
+}
+
+/*HERO SECTION*/
+.hero-section{
+    background-image: url("./images/torshov.jpg");
+    background-size: cover;
+    height: 343px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1{
+    margin: 0;
+    background-color: #1D3557;
+    color: #FFF;
+    font-weight: 700;
+    font-size: 32px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    
+}
+
+h2{
+    background-color: #457B9D;
+    color: #FFF;
+    font-size: 18px;
+    width: 355px;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+/*ACTIVITIES SECTION*/
+.activities-section{
+    background-color: #F1FAEE;
+    margin: 0;
+    padding: 25px 30px;
+}
+#activity-list{
+    display:flex;
+    justify-content: space-around;
+    margin: 25px 0;
+}
+.activities-section img{
+    border-radius: 50%;
+}
+
+h3{
+    margin: 0 0 40px 0;
+    font-weight: bold;
+    font-size: 24px;
+    
+}
+
+h4{
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+p{
+    font-size: 16px;
+}
+.blue-text{
+    color: #1D3557;
+}
+
+#activity-theatre, #activity-park, #activity-sports{
+    width: 200px;
+}
+/*GUIDE SECTION*/
+
+.guide-section{
+    margin: 40px auto;
+    display: flex;
+    width: 400px;
+    align-items: center;
+    background-color: #A8DADC;
+    border-radius: 16px;
+    border-bottom: 5px solid #1D3557;
+    padding: 30px 15px;
+    
+}
+.guide-section img{
+    width: 180px;
+    border-radius: 16px;
+    margin-right: 10px;
+}
+
+#guide-information{
+    width:190px;
+}
+
+
+#guide-information p{
+    font-style: italic;
+}
+
